@@ -1,32 +1,30 @@
 {
-  "at": "2026-12-07T06:59:55+00:00",
+  "at": "2026-12-08T06:37:40+00:00",
   "dedupe": {
-    "dup_content": 7,
-    "dup_id": 125,
-    "new": 28,
+    "dup_content": 12,
+    "dup_id": 152,
+    "new": 52,
     "repost": 0,
-    "total": 160
+    "total": 216
   },
-  "failures": [
-    "glassdoor/marketing-assistant: RuntimeError"
-  ],
+  "failures": [],
   "fetched": {
     "_dropped": {
-      "by_title": 123,
-      "dup_in_run": 39
+      "by_title": 153,
+      "dup_in_run": 46
     },
     "_enrichment": {
       "dead": 0,
-      "enriched": 9,
+      "enriched": 4,
       "reclassified": 1,
-      "with_applicants": 9
+      "with_applicants": 4
     },
-    "company_site": 91,
-    "glassdoor": 150,
+    "company_site": 86,
+    "glassdoor": 180,
     "gradireland": 10,
-    "indeed": 4,
-    "linkedin": 67
+    "indeed": 69,
+    "linkedin": 70
   },
-  "new": 28,
+  "new": 52,
   "recipients": 1
 }
